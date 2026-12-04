@@ -1,0 +1,20 @@
+{
+  "name": "bashkit",
+  "package": "bashkit",
+  "version": "1.0.0",
+  "title": "مكتبة bashkit — مكتبة bashkit للغة APL للغة APL",
+  "description": "مكتبة bashkit للغة APL. كلمات عربية للغة APL تلف حزمة bashkit.",
+  "entry": "bashkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bashkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bashkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bashkit"
+}
