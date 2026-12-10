@@ -3,7 +3,7 @@
  "package": "bashkit",
  "version": "1.0.0",
  "title": "مكتبة bashkit للغة APL",
- "description": "مكتبة bashkit للغة APL. كلمات عربية للغة APL تلف حزمة bashkit.",
+ "description": "مفسّر bash معزول للوكلاء بأسماء عربية: تنفيذ الأوامر، ومعالجة أخطائها، وتحويل الالتزامات إلى بايتات.",
  "entry": "bashkit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
